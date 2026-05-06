@@ -1,0 +1,14 @@
+C:\Users\student\source\repos\RecipeBook\RecipeBook\bin\Debug\net10.0\RecipeBook.deps.json
+C:\Users\student\source\repos\RecipeBook\RecipeBook\bin\Debug\net10.0\RecipeBook.runtimeconfig.json
+C:\Users\student\source\repos\RecipeBook\RecipeBook\bin\Debug\net10.0\RecipeBook.dll
+C:\Users\student\source\repos\RecipeBook\RecipeBook\bin\Debug\net10.0\RecipeBook.pdb
+C:\Users\student\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.csproj.AssemblyReference.cache
+C:\Users\student\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.AssemblyInfo.cs
+C:\Users\student\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.dll
+C:\Users\student\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\refint\RecipeBook.dll
+C:\Users\student\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.pdb
+C:\Users\student\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.genruntimeconfig.cache
+C:\Users\student\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\ref\RecipeBook.dll
